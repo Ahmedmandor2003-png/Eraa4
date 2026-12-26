@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="Chalenge1/Chalenge1.csproj" />
+  <Project Path="Chalenge2/Chalenge2.csproj" />
+  <Project Path="Chalenge3/Chalenge3.csproj" Id="bfa95f9e-5bd5-400c-a2fa-882b26d888a9" />
+  <Project Path="Eraa4/Eraa4.csproj" />
+  <Project Path="Task4_MainTask/Task4_MainTask.csproj" Id="c23226db-5504-43c4-8dd6-9b63f4fdcce8" />
+  <Project Path="Task4_TaskReserch/Task4_TaskReserch.csproj" Id="b4b6b151-33e1-4ff0-bffd-4826568bf856" />
+</Solution>
